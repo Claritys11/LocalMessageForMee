@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  },
+  "name": "local-backend-demo",
+  "version": "1.0.0",
+  "description": "## Cara jalankan 1. Install Node.js 2. Buka folder ini di terminal 3. Jalankan:    ```bash    npm init -y    npm install express sqlite3    node server.js    ``` 4. Buka browser ke: http://localhost:3000/index.html 5. Isi form → klik submit → data masuk database (data.db)",
+  "main": "server.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
